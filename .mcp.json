@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "smartlyq": {
+      "type": "http",
+      "url": "https://mcp.smartlyq.com/claude"
+    }
+  }
+}

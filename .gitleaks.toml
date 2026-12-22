@@ -1,0 +1,13 @@
+# gitleaks: secret scanning (CI: .github/workflows/gitleaks.yml).
+# The default rules, plus an allowlist for documentation placeholders.
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Placeholders and documentation examples"
+regexTarget = "secret"
+regexes = [
+  '''(?i)^(your|my|example|sample|test|dummy|fake)[_-]''',
+  '''(?i)(your[_-]?api[_-]?key|x{3,}|\*{3,}|<[^>]+>|\$\{[^}]+\})''',
+]

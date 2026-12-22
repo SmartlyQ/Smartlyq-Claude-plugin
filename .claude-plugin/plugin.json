@@ -1,0 +1,12 @@
+{
+  "name": "smartlyq",
+  "displayName": "SmartlyQ",
+  "version": "1.0.0",
+  "description": "Plan, publish and measure your social media posts from your SmartlyQ account, with guides that help Claude schedule posts, read analytics and reply to comments.",
+  "author": {
+    "name": "Innoviden OE",
+    "url": "https://smartlyq.com"
+  },
+  "license": "MIT",
+  "privacyPolicyUrl": "https://smartlyq.com/legal/privacy"
+}
