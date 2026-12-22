@@ -35,6 +35,10 @@ The plugin runs no code on your computer and holds no keys.
 
 Your requests go only to the SmartlyQ connector, with your own SmartlyQ sign-in and the permissions you allowed. The plugin stores nothing itself. Some calls are charged to your SmartlyQ account. See the [privacy policy](https://smartlyq.com/legal/privacy) and the [setup guide](https://docs.smartlyq.com/claude).
 
+## Troubleshooting
+
+What a message in Claude means and what to do about it (a switched-off app, signing in again, a missing permission, plan, payment or wallet messages, a failed post, a wrong schedule time): see [Troubleshooting](https://docs.smartlyq.com/claude#troubleshooting).
+
 ## Support
 
-[smartlyq.com/contact](https://smartlyq.com/contact)
+Email [support@smartlyq.com](mailto:support@smartlyq.com) or use [smartlyq.com/contact](https://smartlyq.com/contact). [Terms of service](https://smartlyq.com/legal/terms).

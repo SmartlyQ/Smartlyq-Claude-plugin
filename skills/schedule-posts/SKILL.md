@@ -11,7 +11,7 @@ Use this when the user wants to post, schedule or plan social media posts.
 4. Publish:
    - a time was given: `schedule_social_post` with `scheduled_time` WITHOUT an offset and `timezone` set to the user's IANA time zone (for example America/New_York);
    - "now": `create_social_post`. It cannot be undone.
-   - TikTok needs `platform_options.tiktok.visibility` (public, friends or private): ask the user, never choose for them.
+   - TikTok needs `platform_options.tiktok.visibility` (public, followers, friends or private; a private TikTok account offers followers instead of public): ask the user, never choose for them.
 5. Report the result per account. For a failed account, say what went wrong in plain words; `retry_social_post` can publish a failed post again once the user agrees.
 
 To plan a week of posts, draft them all first, show the full plan with dates and times, and schedule only after the user confirms the plan. `list_social_posts` shows what is already scheduled, published or failed.
