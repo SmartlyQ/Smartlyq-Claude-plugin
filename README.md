@@ -12,7 +12,7 @@ Publishing, replying and anything else that cannot be undone is shown to you in 
 
 ## Connect
 
-You need a SmartlyQ account on a plan that includes API access, with at least one social account connected in SmartlyQ. There is no API key to paste.
+You need a SmartlyQ account on a plan that includes API access, with at least one social account connected in SmartlyQ. You sign in with your SmartlyQ account; there is nothing to copy or paste.
 
 1. Add the plugin.
 2. Open the plugin's page and connect the SmartlyQ connector under Connectors. A SmartlyQ sign-in page opens: sign in, pick the workspace, review the permissions and select Allow.
@@ -25,11 +25,11 @@ You need a SmartlyQ account on a plan that includes API access, with at least on
 
 ## What the plugin contains
 
-- `skills/get-started`: shows what is connected and what you can do.
-- `skills/schedule-posts`: drafts, confirms and publishes or schedules posts.
-- `.mcp.json`: the SmartlyQ connector at `https://mcp.smartlyq.com/claude`.
+- A get-started skill: shows what is connected and what you can do.
+- A schedule-posts skill: drafts, confirms and publishes or schedules posts.
+- The address of the SmartlyQ connector: https://mcp.smartlyq.com/claude.
 
-The plugin runs no code on your computer and holds no keys.
+The plugin runs no code on your computer and stores nothing on it.
 
 ## Your data
 
